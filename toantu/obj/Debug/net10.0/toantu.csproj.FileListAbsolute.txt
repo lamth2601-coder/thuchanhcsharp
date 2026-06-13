@@ -1,0 +1,14 @@
+D:\lamHnaau-Csharp\toantu\bin\Debug\net10.0\toantu.exe
+D:\lamHnaau-Csharp\toantu\bin\Debug\net10.0\toantu.deps.json
+D:\lamHnaau-Csharp\toantu\bin\Debug\net10.0\toantu.runtimeconfig.json
+D:\lamHnaau-Csharp\toantu\bin\Debug\net10.0\toantu.dll
+D:\lamHnaau-Csharp\toantu\bin\Debug\net10.0\toantu.pdb
+D:\lamHnaau-Csharp\toantu\obj\Debug\net10.0\toantu.GeneratedMSBuildEditorConfig.editorconfig
+D:\lamHnaau-Csharp\toantu\obj\Debug\net10.0\toantu.AssemblyInfoInputs.cache
+D:\lamHnaau-Csharp\toantu\obj\Debug\net10.0\toantu.AssemblyInfo.cs
+D:\lamHnaau-Csharp\toantu\obj\Debug\net10.0\toantu.csproj.CoreCompileInputs.cache
+D:\lamHnaau-Csharp\toantu\obj\Debug\net10.0\toantu.dll
+D:\lamHnaau-Csharp\toantu\obj\Debug\net10.0\refint\toantu.dll
+D:\lamHnaau-Csharp\toantu\obj\Debug\net10.0\toantu.pdb
+D:\lamHnaau-Csharp\toantu\obj\Debug\net10.0\toantu.genruntimeconfig.cache
+D:\lamHnaau-Csharp\toantu\obj\Debug\net10.0\ref\toantu.dll

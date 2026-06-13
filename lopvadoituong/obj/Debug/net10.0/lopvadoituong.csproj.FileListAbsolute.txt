@@ -1,0 +1,14 @@
+D:\lamHnaau-Csharp\lopvadoituong\bin\Debug\net10.0\lopvadoituong.exe
+D:\lamHnaau-Csharp\lopvadoituong\bin\Debug\net10.0\lopvadoituong.deps.json
+D:\lamHnaau-Csharp\lopvadoituong\bin\Debug\net10.0\lopvadoituong.runtimeconfig.json
+D:\lamHnaau-Csharp\lopvadoituong\bin\Debug\net10.0\lopvadoituong.dll
+D:\lamHnaau-Csharp\lopvadoituong\bin\Debug\net10.0\lopvadoituong.pdb
+D:\lamHnaau-Csharp\lopvadoituong\obj\Debug\net10.0\lopvadoituong.GeneratedMSBuildEditorConfig.editorconfig
+D:\lamHnaau-Csharp\lopvadoituong\obj\Debug\net10.0\lopvadoituong.AssemblyInfoInputs.cache
+D:\lamHnaau-Csharp\lopvadoituong\obj\Debug\net10.0\lopvadoituong.AssemblyInfo.cs
+D:\lamHnaau-Csharp\lopvadoituong\obj\Debug\net10.0\lopvadoituong.csproj.CoreCompileInputs.cache
+D:\lamHnaau-Csharp\lopvadoituong\obj\Debug\net10.0\lopvadoituong.dll
+D:\lamHnaau-Csharp\lopvadoituong\obj\Debug\net10.0\refint\lopvadoituong.dll
+D:\lamHnaau-Csharp\lopvadoituong\obj\Debug\net10.0\lopvadoituong.pdb
+D:\lamHnaau-Csharp\lopvadoituong\obj\Debug\net10.0\lopvadoituong.genruntimeconfig.cache
+D:\lamHnaau-Csharp\lopvadoituong\obj\Debug\net10.0\ref\lopvadoituong.dll
